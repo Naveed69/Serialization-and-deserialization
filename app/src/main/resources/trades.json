@@ -1,0 +1,13 @@
+[{
+  "id": 101,
+  "symbol": "TCS",
+  "quantity": 50,
+  "price": 3500
+},
+  {
+    "id": 102,
+    "symbol": "HCL",
+    "quantity": 520,
+    "price": 300
+  }
+]
